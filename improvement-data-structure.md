@@ -8,7 +8,7 @@ Improvement data is in `json` format, it is parsed as an array, each element is 
     "name": "九三式水中聴音機",  // item name, parsed in japanese
     "improvement": [  // improvement options, an Array
       {
-        "upgrade": {  // upgrade information
+        "upgrade": {  // upgrade information, if not set, will be false
           "level": 3,  //  improvement level after upgrade
           "name": "三式水中探信儀",
           "icon": 18
